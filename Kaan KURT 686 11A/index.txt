@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    
+<style>
+    body{
+        margin:0;
+        font-family: "Times New Roman", serif;
+        background:#b56c6c;
+    }
+
+    /* ÜST BAR */
+    header{
+        background:#d2b5b5;
+        padding:20px 40px;
+        display:flex;
+        align-items:center;
+        justify-content:space-between;
+    }
+
+    header img{
+        width:80px;
+    }
+
+    .brand{
+        font-size:32px;
+        font-style:italic;
+        margin-left:20px;
+    }
+
+    nav a{
+        margin-left:40px;
+        text-decoration:none;
+        color:black;
+        font-size:22px;
+        font-style:italic;
+    }
+
+    /* ÜRÜN BAŞLIK */
+    h2{
+        text-align:center;
+        font-size:30px;
+        margin-top:30px;
+        font-style:italic;
+    }
+
+    /* ÜRÜN KARTLARI */
+    .container{
+        width:90%;
+        margin:auto;
+        margin-top:30px;
+        display:grid;
+        grid-template-columns: repeat(3, 1fr);
+        gap:40px;
+    }
+
+    .card{
+        background:#d2b5b5;
+        padding:30px;
+        border-radius:30px;
+        text-align:center;
+        font-size:22px;
+        font-style:italic;
+    }
+
+    .card img{
+        width:150px;
+        height:auto;
+        border-radius:20px;
+        margin-top:10px;
+        margin-bottom:10px;
+    }
+</style>
+
+</head>
+<body>
+
+<header>
+    <div style="display:flex; align-items:center;">
+        <img src="resimler/kirtasiye-magazasi-logo-tasarimi_232149909696.png" alt="logo">
+        <span class="brand">King stationary</span>
+    </div>
+
+    <nav>
+        <a href="index.html">Ürünler</a>
+        <a href="iletişim.html">İletişim</im></a>
+    </nav>
+</header>
+
+<h2>Ürünler</h2>
+
+<div class="container">
+
+    <!-- 1. ürün -->
+    <div class="card">
+        Dolma Kalem <br>
+        <img src="resimler/indir.png">
+        <br>50€
+    </div>
+
+    <!-- 2. ürün -->
+    <div class="card">
+        Mukavva Karton <br>
+        <img src="resimler/indir.jpeg">
+        <br>12€
+    </div>
+
+    <!-- 3. ürün -->
+    <div class="card">
+        Uçlu Kalem Çeşitleri <br>
+        <img src="resimler/indir (1).jpeg">
+        <br>10€
+    </div>
+
+    <!-- 4. ürün -->
+    <div class="card">
+        Defter Çeşitleri <br>
+        <img src="resimler/defter.png">
+        <br>28€
+    </div>
+
+    <!-- 5. ürün -->
+    <div class="card">
+        Sırt Çantası <br>
+        <img src="resimler/çanta.png">
+        <br>69€
+    </div>
+
+    <!-- 6. ürün -->
+    <div class="card">
+        Kalemlik <br>
+        <img src="resimler/kalemlik.png">
+        <br>11€
+    </div>
+
+</div>
+
+</body>
+</html>
+</body>
+</html>
